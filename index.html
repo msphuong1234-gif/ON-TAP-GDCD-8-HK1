@@ -5,249 +5,169 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>50 câu trắc nghiệm GDCD 8</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<title>40 câu trắc nghiệm GDCD 8</title>
 <style>
-:root{--bg:#eef6f3;--card:#fff;--ink:#17332c;--muted:#5b726b;--teal:#0f766e;--teal2:#115e59;--amber:#f59e0b;--line:#d7e6e0;--good:#15803d;--goodbg:#dcfce7;--bad:#b91c1c;--badbg:#fee2e2;--chip:#e0f2ef}
-@media(prefers-color-scheme:dark){:root{--bg:#0c1a17;--card:#142622;--ink:#e6f2ee;--muted:#a7beb6;--teal:#2dd4bf;--teal2:#5eead4;--line:#27453d;--good:#4ade80;--goodbg:#14532d;--bad:#fca5a5;--badbg:#450a0a;--chip:#1b3831}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-button{font:inherit;cursor:pointer;min-height:40px}
-.wrap{max-width:920px;margin:0 auto;padding:18px 14px 48px}
-.hero{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;border-radius:22px;padding:24px 22px;box-shadow:0 14px 34px rgba(15,118,110,.28)}
-.hero .k{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#99f6e4}
-.hero h1{margin:6px 0 8px;font-size:clamp(26px,5vw,40px);line-height:1.15}
-.hero p{margin:0;color:#d7f5ef;line-height:1.55;max-width:680px}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 14px;min-width:118px}
-.stat b{display:block;font-size:22px}.stat span{font-size:12.5px;color:#ccfbf1}
-.bar{height:10px;background:rgba(255,255,255,.22);border-radius:99px;margin-top:16px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--amber);border-radius:99px;transition:width .35s}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
-.filters button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 14px;font-weight:600;font-size:14px}
-.filters button.active{background:var(--teal);border-color:var(--teal);color:#fff}
-@media(prefers-color-scheme:dark){.filters button.active{color:#04211d}}
-.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
-.actions button{border-radius:12px;padding:10px 16px;font-weight:700;border:1.5px solid var(--teal);background:transparent;color:var(--teal2)}
-.actions button.primary{background:var(--amber);border-color:var(--amber);color:#451a03}
-.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 14px;box-shadow:0 4px 16px rgba(20,60,50,.06)}
-.qtop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
-.num{background:var(--teal);color:#fff;font-weight:800;border-radius:10px;padding:4px 10px;font-size:14px}
-@media(prefers-color-scheme:dark){.num{color:#04211d}}
-.tag{background:var(--chip);color:var(--teal2);font-size:12.5px;font-weight:700;border-radius:99px;padding:5px 10px}
-.q h2{font-size:17px;line-height:1.55;margin:4px 0 14px;font-weight:700}
+:root{--bg:#eef6f1;--card:#fff;--ink:#17352a;--mut:#5c7268;--line:#cfe3d7;--acc:#177a52;--acc2:#e2f2e8;--ok:#137a3f;--okbg:#dff3e3;--bad:#b42318;--badbg:#fde8e5;--warn:#fff3d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a15;--card:#17271f;--ink:#e6f2eb;--mut:#a8beb2;--line:#2a4436;--acc:#3ecf8e;--acc2:#1d3529;--ok:#5eeaa0;--okbg:#173d27;--bad:#ff9a8f;--badbg:#45201c;--warn:#3a3119}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px 48px}
+h1{font-size:clamp(24px,5vw,36px);margin:4px 0 6px;line-height:1.2}
+.sub{color:var(--mut);margin:0 0 14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;font-weight:600}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+@media(prefers-color-scheme:dark){button.on{color:#06251a}}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:700;margin-top:10px}
+.bar{height:10px;background:var(--acc2);border-radius:99px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.tag{display:inline-block;background:var(--acc2);color:var(--acc);font-weight:800;font-size:13px;padding:3px 10px;border-radius:99px}
+.q h2{font-size:18px;margin:10px 0 12px;line-height:1.45}
 .opts{display:grid;gap:9px}
-@media(min-width:640px){.opts{grid-template-columns:1fr 1fr}}
-.opt{text-align:left;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:13px;padding:12px 14px;line-height:1.45;display:flex;gap:10px;align-items:flex-start;width:100%}
-.opt .L{flex:0 0 28px;height:28px;border-radius:50%;background:var(--chip);color:var(--teal2);font-weight:800;display:grid;place-items:center;font-size:14px}
-.opt:hover{border-color:var(--teal)}
-.opt.correct{background:var(--goodbg);border-color:var(--good)}
-.opt.correct .L{background:var(--good);color:#fff}
+.opt{text-align:left;border-radius:12px;padding:11px 13px;font-weight:500;display:flex;gap:10px;align-items:flex-start;width:100%}
+.opt b{flex:0 0 26px;height:26px;border-radius:50%;background:var(--acc2);display:grid;place-items:center}
+.opt.correct{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.correct b{background:var(--ok);color:#fff}
 .opt.wrong{background:var(--badbg);border-color:var(--bad)}
-.opt.wrong .L{background:var(--bad);color:#fff}
+.opt.wrong b{background:var(--bad);color:#fff}
 .opt:disabled{cursor:default;opacity:1}
-.exp{display:none;margin-top:12px;border-radius:12px;padding:12px 14px;line-height:1.55;font-size:14.5px;background:var(--chip)}
+.exp{display:none;margin-top:12px;background:var(--warn);border-radius:12px;padding:11px 13px}
 .exp.show{display:block}
-.exp b.ok{color:var(--good)}.exp b.no{color:var(--bad)}
-.result{display:none;background:var(--card);border:2px solid var(--amber);border-radius:18px;padding:20px;margin:18px 0;text-align:center}
-.result.show{display:block}
-.result .score{font-size:40px;font-weight:900;color:var(--teal2)}
-.wrongbox{display:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:18px 0}
-.wrongbox.show{display:block}
-.wrongbox h3{margin:0 0 10px}
-.wrongbox li{margin:6px 0;line-height:1.5}
-.empty{color:var(--muted)}
-footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px;line-height:1.6}
+.exp b.ok{color:var(--ok)}.exp b.no{color:var(--bad)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media(prefers-color-scheme:dark){.primary{color:#06251a}}
+.wronglist{margin:8px 0;padding-left:20px}
+.hidden{display:none}
+footer{color:var(--mut);font-size:14px;text-align:center;margin-top:22px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="hero">
-    <div class="k">GDCD 8 · Ôn tập cuối kì I</div>
-    <h1>50 câu trắc nghiệm<br>bám sát đề cương</h1>
-    <p>Bấm chọn đáp án để xem đúng/sai và giải thích ngay. Ôn cả bộ 50 câu hoặc chọn riêng từng chủ đề; cuối bài xem danh sách câu sai và làm lại.</p>
-    <div class="stats">
-      <div class="stat"><b id="stDone">0/50</b><span>đã làm</span></div>
-      <div class="stat"><b id="stScore">0</b><span>câu đúng</span></div>
-      <div class="stat"><b id="stWrong">0</b><span>câu sai</span></div>
-    </div>
-    <div class="bar"><i id="barFill"></i></div>
-  </header>
+<main class="wrap">
+<h1>40 câu trắc nghiệm GDCD 8</h1>
+<p class="sub">Ôn tập cuối kì I · Bài 2 đến Bài 6, mỗi bài 8 câu. Bấm vào đáp án để biết đúng/sai và xem giải thích ngắn.</p>
 
-  <nav class="filters" id="filters" aria-label="Chọn chủ đề"></nav>
-  <div class="actions">
-    <button class="primary" id="btnWrong" type="button">Xem câu sai</button>
-    <button id="btnRedo" type="button">Làm lại câu sai</button>
-    <button id="btnReset" type="button">Làm lại từ đầu</button>
-  </div>
-
-  <section class="wrongbox" id="wrongBox"></section>
-  <main id="list"></main>
-  <section class="result" id="result"></section>
-  <footer>SGK Giáo dục công dân 8 – Kết nối tri thức với cuộc sống · Nội dung bám đề cương ôn tập cuối kì I của trường.</footer>
+<section class="panel" aria-label="Chọn phần ôn tập">
+<div class="filters" id="filters"></div>
+<div class="stats"><span id="prog">Đã làm: 0/40</span><span id="score">Đúng: 0 · Sai: 0</span></div>
+<div class="bar"><i id="barfill"></i></div>
+<div class="actions">
+<button id="redoWrong" class="primary">Làm lại câu sai</button>
+<button id="reset">Làm lại từ đầu</button>
 </div>
+<div id="wrongBox"></div>
+</section>
 
+<div id="list"></div>
+<footer>GDCD 8 · Kết nối tri thức với cuộc sống · Bộ 2: câu mới, không trùng bộ 1</footer>
+</main>
 <script>
-var TOPICS=[
- "Tôn trọng sự đa dạng của các dân tộc và nền văn hoá",
- "Lao động cần cù, sáng tạo, tự giác",
- "Bảo vệ lẽ phải",
- "Bảo vệ môi trường và tài nguyên thiên nhiên",
- "Xác định mục tiêu cá nhân",
- "Tình huống vận dụng tổng hợp"
-];
-/* t: chủ đề 0-5, q: câu hỏi, o: 4 phương án, a: đáp án đúng 0-3, e: giải thích */
+var LESSONS={2:"Bài 2 · Tôn trọng sự đa dạng của các dân tộc",3:"Bài 3 · Lao động cần cù, sáng tạo",4:"Bài 4 · Bảo vệ lẽ phải",5:"Bài 5 · Bảo vệ môi trường và tài nguyên thiên nhiên",6:"Bài 6 · Xác định mục tiêu cá nhân"};
+// [bài, câu hỏi, [A,B,C,D], đáp án đúng 0-3, giải thích]
 var Q=[
-{t:0,q:"Sự đa dạng của các dân tộc và nền văn hoá thể hiện rõ nhất qua những yếu tố nào?",o:["Dân số, diện tích, khí hậu và địa hình của mỗi vùng","Ngôn ngữ, trang phục, ẩm thực, lễ hội, phong tục tập quán","Nghề nghiệp, thu nhập, trình độ học vấn của cư dân","Nhà ở, phương tiện đi lại và các công trình xây dựng"],a:1,e:"Đa dạng văn hoá thể hiện qua ngôn ngữ, trang phục, ẩm thực, lễ hội và phong tục tập quán của mỗi dân tộc."},
-{t:0,q:"Bạn An thích ăn một món bánh của nước ngoài và tìm hiểu cách làm món bánh đó. Việc làm của An thể hiện điều gì?",o:["Thích thể hiện bản thân trước bạn bè","Muốn thay đổi hoàn toàn khẩu vị của mình","Chê bai món ăn truyền thống của dân tộc mình","Tôn trọng sự đa dạng văn hoá qua ẩm thực"],a:3,e:"Ăn và tìm hiểu cách làm món ăn nước ngoài là biểu hiện tôn trọng sự đa dạng văn hoá (ẩm thực)."},
-{t:0,q:"Hành vi nào sau đây thể hiện sự tôn trọng sự đa dạng của các dân tộc?",o:["Lắng nghe bạn dân tộc khác giới thiệu lễ hội quê bạn","Cười nhạo cách phát âm tiếng Việt của bạn vùng cao","Từ chối chơi với bạn khác dân tộc trong lớp học","Bắt bạn phải mặc trang phục giống dân tộc mình"],a:0,e:"Lắng nghe, tìm hiểu văn hoá của dân tộc khác là tôn trọng sự đa dạng; cười nhạo, xa lánh là kì thị."},
-{t:0,q:"Hành vi nào sau đây trái với tôn trọng sự đa dạng văn hoá?",o:["Học hỏi điệu múa truyền thống của dân tộc bạn","Giới thiệu món ăn quê mình với bạn bè quốc tế","Chê bai trang phục truyền thống của dân tộc khác","Tìm hiểu phong tục đón Tết của các dân tộc"],a:2,e:"Chê bai trang phục, phong tục của dân tộc khác là thiếu tôn trọng, mang tính kì thị văn hoá."},
-{t:0,q:"Khi nghe bạn nói tiếng của dân tộc mình, em nên ứng xử thế nào?",o:["Không cười nhạo, có thể hỏi bạn dạy vài câu đơn giản","Yêu cầu bạn không được nói tiếng dân tộc ở trường","Bắt chước giọng nói của bạn để trêu chọc bạn bè","Tránh xa vì không hiểu bạn đang nói điều gì"],a:0,e:"Ngôn ngữ là nét văn hoá riêng của mỗi dân tộc; không cười nhạo, chủ động tìm hiểu là tôn trọng."},
-{t:0,q:"Việc giới thiệu văn hoá dân tộc mình với bạn bè thể hiện điều gì?",o:["Muốn chứng tỏ dân tộc mình hơn các dân tộc khác","Không quan tâm đến văn hoá của các dân tộc khác","Chỉ thích giao lưu với người cùng dân tộc với mình","Tự hào về văn hoá dân tộc và tôn trọng sự đa dạng"],a:3,e:"Giới thiệu văn hoá dân tộc mình vừa thể hiện lòng tự hào, vừa góp phần giao lưu, tôn trọng đa dạng."},
-{t:0,q:"Học hỏi văn hoá của các dân tộc khác cần thực hiện như thế nào?",o:["Tiếp thu tất cả mọi thứ mà không cần chọn lọc","Tiếp thu chọn lọc những điều hay, điều tốt đẹp","Chỉ học hỏi văn hoá của các nước phát triển hơn","Bỏ hẳn phong tục truyền thống của dân tộc mình"],a:1,e:"Tôn trọng đa dạng văn hoá là học hỏi điều hay một cách chọn lọc, giữ gìn bản sắc dân tộc mình."},
-{t:0,q:"Biểu hiện nào sau đây là kì thị văn hoá?",o:["Tham gia lễ hội của dân tộc khác cùng bạn bè","Hỏi bạn về ý nghĩa trang phục truyền thống của bạn","Xa lánh, coi thường bạn vì phong tục quê bạn khác lạ","Chia sẻ món ăn đặc sản quê mình với cả lớp"],a:2,e:"Xa lánh, coi thường người khác vì phong tục, văn hoá khác mình là kì thị, trái với tôn trọng đa dạng."},
+[2,"Bạn mới chuyển đến lớp mặc trang phục truyền thống khác với các bạn. Hiểu đúng về tôn trọng sự đa dạng của các dân tộc là:",["Bắt chước mọi điều của bạn để giống hệt bạn","Tôn trọng tính cách, phong tục, tập quán của dân tộc bạn","Học mọi thứ của bạn rồi biến thành của mình","Chỉ tôn trọng nếu văn hoá của bạn giống của mình"],1,"Tôn trọng đa dạng là tôn trọng tính cách, truyền thống, phong tục, tập quán của dân tộc khác; không phải bắt chước mọi điều hay học mọi thứ thành của mình."],
+[2,"Mẹ nói: “Hàng ngoại không phải lúc nào cũng tốt, hàng Việt nhiều loại rất tốt.” Quan điểm đúng trong câu nói là:",["Hàng nội nhiều loại tốt, không nên sùng hàng ngoại","Chỉ nên dùng hàng ngoại để thể hiện đẳng cấp","Hàng Việt luôn kém nên không nên mua dùng","Hàng ngoại lúc nào cũng tốt hơn hàng Việt Nam"],0,"Không sùng ngoại, không chê hàng Việt: cần đánh giá hàng hoá theo chất lượng thật, hàng nội nhiều loại tốt."],
+[2,"Một số bạn cười nhạo bạn học sinh có màu da và trang phục khác với mình. Việc làm đó thể hiện:",["Cách bảo vệ văn hoá của dân tộc mình","Sự hài hước giúp lớp học vui vẻ hơn","Cách giúp bạn hoà nhập nhanh với lớp","Thiếu lịch sự và có biểu hiện kì thị"],3,"Màu da, trang phục khác nhau là sự đa dạng. Cười nhạo là thiếu lịch sự, có biểu hiện kì thị."],
+[2,"Bạn Mai nhà hoàn cảnh khó khăn nhưng mơ giành học bổng du học để học hỏi văn hoá nước khác. Em nên:",["Chế giễu vì nhà nghèo thì không thể du học","Khuyên Mai bỏ ước mơ vì quá xa vời","Động viên, tôn trọng ước mơ học hỏi của Mai","Nói chỉ người giàu mới xứng đáng du học"],2,"Hoàn cảnh khó vẫn có thể học giỏi, nhận học bổng. Cần tôn trọng, động viên ước mơ của bạn, không chế giễu."],
+[2,"Danh ngôn của Victor Hugo nói sự vĩ đại của một dân tộc không đo bằng:",["Lịch sử văn hoá lâu đời của dân tộc đó","Số dân đông hay lãnh thổ rộng lớn","Tinh thần đoàn kết của nhân dân nước đó","Những đóng góp của dân tộc cho nhân loại"],1,"Victor Hugo: vĩ đại của một dân tộc không đo bằng số dân hay lãnh thổ, dù dân tộc đó nhỏ bé."],
+[2,"Tôn trọng sự đa dạng của các dân tộc mang lại điều gì?",["Văn hoá nhân loại thêm đặc sắc, tăng giao lưu học hỏi","Mọi dân tộc trên thế giới trở nên giống hệt nhau","Văn hoá của dân tộc mình dần bị xoá bỏ hết","Các dân tộc không cần học hỏi lẫn nhau nữa"],0,"Tôn trọng đa dạng làm văn hoá nhân loại thêm đặc sắc, tăng giao lưu, học hỏi — kể cả liên kết đào tạo với cơ sở giáo dục nước ngoài."],
+[2,"Khi giao lưu với học sinh quốc tế và dự lễ hội của dân tộc khác, ứng xử đúng là:",["Tự ý làm trái quy tắc lễ hội cho thêm vui","Chỉ giao lưu với người giống văn hoá của mình","Né tránh bạn nước ngoài vì có nhiều khác biệt","Thân thiện với bạn, tuân thủ quy tắc của lễ hội"],3,"Cần ứng xử thân thiện với công dân nước khác và tuân thủ quy tắc khi dự lễ hội của dân tộc khác."],
+[2,"Bạn Tuấn chỉ nghe nhạc, xem phim nước ngoài và bài trừ cải lương, quan họ, hát xoan. Tuấn đang:",["Tôn trọng sự đa dạng văn hoá của thế giới","Học hỏi chọn lọc văn hoá tiên tiến của nước ngoài","Chưa tôn trọng văn hoá của dân tộc mình","Bảo vệ bản sắc văn hoá của dân tộc Việt Nam"],2,"Học hỏi văn hoá nước ngoài phải đi cùng trân trọng văn hoá dân tộc mình; bài trừ cải lương, quan họ, xoan là chưa tôn trọng văn hoá dân tộc."],
 
-{t:1,q:"Lao động tự giác được hiểu là gì?",o:["Chủ động làm việc, không đợi nhắc nhở hay áp lực bên ngoài","Chỉ làm việc khi có người kiểm tra, giám sát thường xuyên","Làm việc thật nhanh để được nghỉ ngơi sớm hơn mọi người","Chọn việc nhẹ nhàng, tránh những việc khó khăn, vất vả"],a:0,e:"Tự giác là chủ động làm việc không đợi nhắc nhở, không do áp lực bên ngoài thúc ép."},
-{t:1,q:"Lao động sáng tạo là gì?",o:["Làm việc theo đúng cách cũ cho chắc chắn, an toàn","Làm việc nhiều giờ liên tục mà không cần nghỉ ngơi","Luôn suy nghĩ, cải tiến, tìm tòi cách giải quyết tối ưu","Chỉ làm những việc mình thích, bỏ qua việc còn lại"],a:2,e:"Sáng tạo là luôn suy nghĩ, cải tiến, tìm cái mới và cách giải quyết tối ưu để nâng cao chất lượng, hiệu quả."},
-{t:1,q:"Người lao động cần cù có biểu hiện nào sau đây?",o:["Làm việc qua loa cho xong rồi nghỉ ngơi sớm","Chăm chỉ, kiên trì, không ngại khó khăn, vất vả","Chỉ làm việc khi được khen thưởng, động viên","Trốn tránh những công việc nặng nhọc, phức tạp"],a:1,e:"Cần cù là chăm chỉ, kiên trì, không ngại khó trong lao động và học tập."},
-{t:1,q:"Hành vi nào sau đây trái với lao động tự giác?",o:["Tự chuẩn bị bài học trước khi đến lớp mỗi ngày","Chủ động trực nhật lớp khi đến phiên của mình","Tự sắp xếp góc học tập gọn gàng, ngăn nắp","Chờ bố mẹ nhắc mới ngồi vào bàn học bài"],a:3,e:"Chờ nhắc nhở mới làm là thiếu tự giác; tự giác là chủ động làm không đợi ai nhắc."},
-{t:1,q:"Biểu hiện của lao động sáng tạo trong học tập là gì?",o:["Học thuộc lòng mọi bài mà không cần hiểu nội dung","Cải tiến phương pháp học để nhớ bài nhanh và lâu hơn","Chép nguyên bài giải của bạn cho đỡ mất thời gian","Chỉ học những môn mình yêu thích, bỏ môn còn lại"],a:1,e:"Cải tiến phương pháp, tìm cách làm hiệu quả hơn là biểu hiện của lao động sáng tạo."},
-{t:1,q:"Khi làm sai một việc, người lao động sáng tạo sẽ làm gì?",o:["Nghiêm khắc sửa sai lầm, rút kinh nghiệm cho lần sau","Đổ lỗi cho hoàn cảnh và cho những người xung quanh","Bỏ qua, coi như không có chuyện gì xảy ra cả","Từ bỏ công việc đó và không làm lại lần nữa"],a:0,e:"Nghiêm khắc sửa sai lầm, rút kinh nghiệm là biểu hiện của lao động sáng tạo."},
-{t:1,q:"Việc làm nào thể hiện tính tự giác trong học tập?",o:["Đợi thầy cô kiểm tra mới ôn lại bài đã học","Nhờ bạn làm hộ bài tập về nhà cho nhanh xong","Chỉ học bài khi sắp đến kì kiểm tra cuối kì","Tự ôn bài, chuẩn bị bài mới không đợi ai nhắc"],a:3,e:"Tự ôn bài, chuẩn bị bài không đợi nhắc nhở là lao động tự giác trong học tập."},
-{t:1,q:"Hành vi ỷ lại trong lao động được thể hiện ở việc nào?",o:["Chủ động nhận phần việc khó về mình để làm","Kiên trì làm đến cùng dù công việc vất vả","Chờ bạn làm phần khó, mình chỉ làm phần dễ","Tìm cách mới để hoàn thành công việc tốt hơn"],a:2,e:"Ỷ lại là dựa dẫm, chờ người khác làm thay, trái ngược với tự giác, cần cù."},
-{t:1,q:"Lao động sáng tạo giúp ích gì cho công việc?",o:["Nâng cao chất lượng và hiệu quả của công việc","Giúp trốn tránh được những việc khó khăn nhất","Làm cho công việc trở nên phức tạp hơn trước","Chỉ có lợi cho người làm, không lợi cho tập thể"],a:0,e:"Sáng tạo tìm cách giải quyết tối ưu nên nâng cao chất lượng, hiệu quả lao động."},
-{t:1,q:"Biểu hiện của lười biếng trong lao động là gì?",o:["Chăm chỉ làm việc, không ngại việc khó khăn","Trốn tránh việc khó, làm việc bỏ dở giữa chừng","Chủ động giúp đỡ bạn bè khi bạn gặp khó khăn","Kiên trì rèn luyện để tay nghề ngày càng tốt"],a:1,e:"Lười biếng, trốn tránh, bỏ dở việc là trái ngược với cần cù, tự giác."},
+[3,"Trong bất kì lĩnh vực lao động nào, muốn công việc hiệu quả, có chất lượng, người lao động cần:",["Làm theo thói quen cũ mãi, không thay đổi","Chỉ cần sức khoẻ, không cần phải suy nghĩ","Chỉ cần thông minh bẩm sinh là đã đủ","Cần cù kết hợp với sáng tạo trong công việc"],3,"Lao động ở lĩnh vực nào cũng cần cần cù kết hợp sáng tạo mới đạt hiệu quả, chất lượng."],
+[3,"Nhận định đúng về sự sáng tạo trong lao động là:",["Chỉ do bẩm sinh, không thể rèn luyện được","Chỉ người học thật giỏi mới có sáng tạo","Hình thành qua lao động thực tiễn, nảy sinh sáng kiến cải tiến","Tự nhiên xuất hiện, không cần phải làm việc"],2,"Sáng tạo không chỉ do bẩm sinh; nó hình thành qua lao động thực tiễn, từ đó nảy sinh sáng kiến cải tiến quy trình."],
+[3,"Nhà khoa học miệt mài lai tạo giống cây năng suất cao dù phòng thí nghiệm còn thiếu thốn. Đó là biểu hiện của:",["Cần cù và sáng tạo trong lao động","Chỉ cần cù mà không hề có sự sáng tạo","Làm việc tuỳ tiện, không có mục đích rõ ràng","Lười biếng, ỷ lại vào sự giúp đỡ của người khác"],0,"Vượt khó, kiên trì nghiên cứu để tạo giống mới là cần cù kết hợp sáng tạo."],
+[3,"Trưởng phòng thiết kế luôn trông chờ nhân viên nghĩ hộ mọi ý tưởng mới. Người trưởng phòng đó:",["Thể hiện tính sáng tạo cao trong quản lí","Chưa cần cù, sáng tạo, còn ỷ lại nhân viên","Biết phân công công việc hợp lí cho tập thể","Đang tiết kiệm thời gian một cách hiệu quả"],1,"Trông chờ, ỷ lại vào nhân viên là chưa cần cù, chưa sáng tạo trong lao động."],
+[3,"Kĩ sư cải tiến, nâng cấp phần mềm kế toán bằng ý tưởng đột phá giúp xử lí số liệu nhanh hơn. Việc làm đó là:",["Biểu hiện sáng tạo trong lao động","Biểu hiện lười biếng trong lao động","Hành vi vi phạm kỉ luật lao động","Việc làm không cần thiết, tốn thời gian"],0,"Đưa ra ý tưởng đột phá cải tiến công cụ làm việc là biểu hiện của sáng tạo."],
+[3,"Câu tục ngữ “Cái khó ló cái khôn” có nghĩa là:",["Khó khăn khiến con người dễ dàng bỏ cuộc","Thông minh quan trọng hơn chăm chỉ lao động","Làm việc quần quật cả ngày là tốt nhất","Khó khăn thúc đẩy con người nảy sinh sáng kiến"],3,"“Cái khó ló cái khôn”: khó khăn thúc đẩy sáng kiến. Tương tự: “Cần cù bù thông minh”, “Có công mài sắt, có ngày nên kim”, “Một phút nghĩ hay hơn cả ngày quần quật”."],
+[3,"Giáo sư Trần Đại Nghĩa chế tạo vũ khí phục vụ kháng chiến trong điều kiện thiếu thốn là tấm gương về:",["Chỉ cần cù mà không cần đến sáng tạo","Chỉ sáng tạo mà không cần lao động","Cần cù, sáng tạo trong lao động","Ỷ lại vào điều kiện sẵn có để làm việc"],2,"Trần Đại Nghĩa là tấm gương cần cù, sáng tạo, góp phần xây dựng và bảo vệ quê hương."],
+[3,"Câu tục ngữ “Cần cù bù thông minh” có ý nghĩa là:",["Thông minh bẩm sinh quan trọng hơn chăm chỉ","Chăm chỉ, bền bỉ có thể bù hạn chế về năng khiếu","Chỉ người thông minh mới đạt được thành công","Làm việc thật nhiều thì không cần phải suy nghĩ"],1,"“Cần cù bù thông minh”: chăm chỉ, bền bỉ trong học tập và lao động có thể bù đắp hạn chế về năng khiếu, giúp đạt kết quả tốt."],
 
-{t:2,q:"Câu ca dao “Dù cho đất đổi trời thay / Trăm năm vẫn giữ lòng ngay với đời” nói về điều gì?",o:["Ca ngợi vẻ đẹp của thiên nhiên, đất trời quê hương","Khuyên con người sống khéo léo để được lòng mọi người","Nhắc nhở giữ gìn sức khoẻ để sống lâu trăm tuổi","Giữ gìn lẽ phải, sự ngay thẳng trong cuộc sống"],a:3,e:"“Giữ lòng ngay với đời” là giữ gìn lẽ phải, sống ngay thẳng dù hoàn cảnh thay đổi."},
-{t:2,q:"Vì sao cần phải bảo vệ lẽ phải?",o:["Để đẩy lùi cái sai, cái xấu, làm lành mạnh quan hệ xã hội","Để được mọi người khen ngợi và nể phục mình hơn","Để tránh bị liên lụy khi người khác làm việc sai trái","Để chứng tỏ mình luôn đúng trong mọi cuộc tranh luận"],a:0,e:"Bảo vệ lẽ phải giúp ứng xử phù hợp, đẩy lùi cái sai cái xấu, lành mạnh quan hệ xã hội."},
-{t:2,q:"Thấy bạn quay cóp trong giờ kiểm tra, em nên làm gì?",o:["Im lặng vì việc đó không liên quan đến mình","Quay cóp theo bạn để đạt điểm cao như bạn","Nhắc nhở bạn, nếu cần báo thầy cô một cách phù hợp","Chụp ảnh bạn rồi đăng lên mạng để bêu xấu bạn"],a:2,e:"Lên tiếng trước việc sai trái bằng cách phù hợp là bảo vệ lẽ phải; im lặng là tiếp tay cái xấu."},
-{t:2,q:"Im lặng trước việc làm sai trái của người khác có ý nghĩa gì?",o:["Là cách ứng xử khôn ngoan, tránh rắc rối cho mình","Là tiếp tay cho cái xấu, cái sai tiếp tục tồn tại","Là tôn trọng quyền tự do của người khác hoàn toàn","Là giữ được tình bạn, tình đoàn kết trong tập thể"],a:1,e:"Im lặng trước sai trái là tiếp tay cho cái xấu; cần lên tiếng dù việc không liên quan trực tiếp đến mình."},
-{t:2,q:"Học sinh bảo vệ lẽ phải bằng cách nào là phù hợp?",o:["Dùng vũ lực để ngăn chặn mọi việc làm sai trái","Tự ý xử phạt người làm sai theo ý của mình","Đăng bài chỉ trích người sai lên mạng xã hội","Bằng lời nói, hành động phù hợp với lứa tuổi"],a:3,e:"Học sinh bảo vệ lẽ phải bằng lời nói, hành động phù hợp lứa tuổi, đúng quy định."},
-{t:2,q:"Khi bạn dám đứng ra nói thật về một việc làm sai, em nên làm gì?",o:["Xa lánh bạn vì sợ bị liên lụy đến mình","Coi thường bạn vì bạn hay lo chuyện bao đồng","Khích lệ, ủng hộ bạn bảo vệ lẽ phải, nói sự thật","Khuyên bạn lần sau cứ im lặng cho yên chuyện"],a:2,e:"Khích lệ, ủng hộ người bảo vệ lẽ phải là việc học sinh nên làm."},
-{t:2,q:"Phê phán hành vi sai trái cần thực hiện như thế nào?",o:["Góp ý thẳng thắn, đúng mực, không xúc phạm người khác","Mắng chửi, bêu xấu người sai trước đám đông thật to","Nói xấu sau lưng để mọi người cùng xa lánh họ","Im lặng bỏ qua để giữ hoà khí với mọi người"],a:0,e:"Phê phán cái sai cần thẳng thắn nhưng đúng mực, không xúc phạm nhân phẩm người khác."},
-{t:2,q:"Bảo vệ lẽ phải mang lại lợi ích gì cho xã hội?",o:["Làm cho mọi người sợ hãi, không dám bày tỏ ý kiến","Xã hội ổn định, phát triển, củng cố niềm tin vào pháp luật","Giúp một số người có thêm quyền lực, địa vị cao hơn","Khiến quan hệ giữa mọi người trở nên căng thẳng hơn"],a:1,e:"Bảo vệ lẽ phải giúp xã hội ổn định, phát triển, củng cố niềm tin vào cộng đồng, pháp luật, lương tri."},
+[4,"Lẽ phải được hiểu là:",["Điều đúng đắn, hợp đạo lí và lợi ích chung","Điều đa số người nói, dù điều đó sai","Điều có lợi riêng cho bản thân mình","Ý kiến của người có quyền lực nhất"],0,"Lẽ phải là điều đúng đắn, phù hợp với đạo lí và lợi ích chung của xã hội."],
+[4,"Khi tranh luận để bảo vệ lẽ phải, cách làm đúng là:",["Giữ im lặng dù biết rõ điều sai trái","Nói thật to để át ý kiến của người khác","Theo ý kiến đa số mà không cần suy nghĩ","Lắng nghe, phân tích đúng sai rồi đưa ra ý kiến"],3,"Bảo vệ lẽ phải cần hiểu biết và chính kiến: biết lắng nghe, phân tích đúng sai rồi mới đưa ý kiến."],
+[4,"Chấp hành nội quy nơi sinh sống, học tập và làm việc là:",["Việc làm không liên quan đến lẽ phải","Chỉ cần làm khi có người kiểm tra","Biểu hiện tôn trọng và bảo vệ lẽ phải","Hành vi thể hiện sự yếu đuối, sợ hãi"],2,"Chấp hành nội quy là một biểu hiện của tôn trọng, bảo vệ lẽ phải."],
+[4,"Em biết chắc ý kiến của mình đúng nhưng đa số bạn trong lớp nói sai. Em nên:",["Bỏ cuộc, theo số đông cho yên chuyện","Dùng lí lẽ phân tích, thuyết phục mọi người","Giận dữ, xúc phạm những bạn khác ý kiến","Im lặng, mặc kệ hậu quả sẽ xảy ra"],1,"Dù đa số nói sai, vẫn cần dùng lí lẽ phân tích, thuyết phục, không bỏ cuộc theo số đông."],
+[4,"Nhận định đúng về ý kiến của bản thân là:",["Mọi ý kiến của mình đều luôn luôn đúng","Ý kiến của mình sai vẫn phải bảo vệ đến cùng","Không bao giờ được thay đổi ý kiến của mình","Ý kiến sai phải sửa, ý kiến đúng mới bảo vệ"],3,"Không phải mọi ý kiến của mình đều đúng: ý sai phải sửa, ý đúng mới bảo vệ."],
+[4,"Câu nói “Lẽ phải không thuộc về kẻ mạnh” có nghĩa là:",["Đúng sai xét theo đạo lí, không theo sức mạnh","Kẻ mạnh luôn là người đúng đắn nhất","Người yếu không bao giờ có lẽ phải","Sức mạnh quyết định mọi cuộc tranh luận"],0,"Lẽ phải thuộc về điều đúng đắn, không thuộc về kẻ có sức mạnh hay quyền lực."],
+[4,"Bạn bị vu oan lấy đồ của lớp, em biết bạn vô tội nên đứng ra làm chứng. Việc làm của em là:",["Bao che cho bạn làm việc sai trái","Bảo vệ lẽ phải, bảo vệ người vô tội","Can thiệp vào việc không liên quan đến mình","Làm mất đoàn kết trong tập thể lớp học"],1,"Đứng ra bảo vệ bạn bị vu oan là bảo vệ lẽ phải."],
+[4,"Em nhặt được chiếc ví có tiền và giấy tờ, bạn khuyên cứ giữ lại tiêu vì “của trời cho”. Việc làm đúng với lẽ phải là:",["Giữ lại tiêu vì mình là người nhặt được ví","Chia đôi số tiền với bạn rồi giấu kín chuyện","Tìm cách trả lại ví cho người đánh mất","Bỏ giấy tờ đi, chỉ giữ lại số tiền trong ví"],2,"Lẽ phải là điều đúng đắn, không phải lợi ích riêng của mình. Nhặt được của rơi phải tìm trả lại người mất, không giữ lại tiêu."],
 
-{t:3,q:"Tài nguyên thiên nhiên là gì?",o:["Những sản phẩm do con người tạo ra trong nhà máy","Các công trình xây dựng phục vụ đời sống con người","Của cải có sẵn trong tự nhiên con người khai thác, sử dụng","Tiền bạc, tài sản mà mỗi gia đình tích lũy được"],a:2,e:"Tài nguyên thiên nhiên là của cải có sẵn trong tự nhiên mà con người khai thác, chế biến, sử dụng."},
-{t:3,q:"Đâu là ví dụ về tài nguyên thiên nhiên?",o:["Khoáng sản, dầu khí, động vật, rừng cây, nguồn nước","Máy móc, thiết bị điện tử trong các nhà máy lớn","Đường sá, cầu cống, nhà cao tầng ở thành phố","Sách vở, đồ dùng học tập của học sinh ở trường"],a:0,e:"Khoáng sản, dầu khí, động vật... là tài nguyên thiên nhiên có sẵn trong tự nhiên."},
-{t:3,q:"Vì sao cần bảo vệ môi trường?",o:["Để con người khai thác tài nguyên được nhiều hơn nữa","Để môi trường trong lành, sạch đẹp, cân bằng sinh thái","Để xây dựng thêm nhiều nhà máy, khu công nghiệp mới","Để giảm bớt công việc dọn dẹp vệ sinh hằng ngày"],a:1,e:"Bảo vệ môi trường giữ môi trường trong lành, sạch đẹp, cân bằng sinh thái, ngăn hậu quả xấu."},
-{t:3,q:"Khai thác tài nguyên thiên nhiên hợp lí nhằm mục đích gì?",o:["Khai thác thật nhanh trước khi tài nguyên cạn kiệt","Chỉ phục vụ nhu cầu của thế hệ hiện tại hôm nay","Tăng sản lượng bằng mọi cách, bất chấp hậu quả","Tài nguyên không cạn kiệt, phát triển bền vững lâu dài"],a:3,e:"Khai thác hợp lí bảo đảm tài nguyên không cạn kiệt, phát triển bền vững cho hiện tại và tương lai."},
-{t:3,q:"Pháp luật nghiêm cấm hành vi nào sau đây?",o:["Đổ chất thải, chất độc hại gây ô nhiễm nguồn nước","Trồng cây xanh quanh nhà để tạo bóng mát, lọc khí","Phân loại rác thải sinh hoạt trước khi bỏ đi","Sử dụng túi vải khi đi chợ thay cho túi ni-lông"],a:0,e:"Pháp luật nghiêm cấm đổ chất thải, chất độc hại, xả thải gây ô nhiễm nguồn nước, lòng đất."},
-{t:3,q:"Hành vi nào bị pháp luật nghiêm cấm đối với rừng?",o:["Trồng rừng phủ xanh đất trống, đồi núi trọc","Tham gia bảo vệ rừng cùng lực lượng kiểm lâm","Chặt phá, lấn chiếm, đốt rừng trái quy định","Tuyên truyền người dân không phá rừng làm rẫy"],a:2,e:"Chặt phá, lấn chiếm, đốt rừng là hành vi pháp luật nghiêm cấm."},
-{t:3,q:"Hành vi nào sau đây vi phạm quy định bảo vệ động vật rừng?",o:["Báo cơ quan chức năng khi thấy động vật bị săn bắt","Tham gia thả động vật hoang dã về môi trường tự nhiên","Tuyên truyền không ăn thịt động vật hoang dã quý hiếm","Săn bắn, nuôi nhốt, buôn bán động vật rừng trái quy định"],a:3,e:"Săn bắn, nuôi nhốt, giết, tàng trữ, buôn bán động vật rừng trái quy định bị nghiêm cấm."},
-{t:3,q:"Hoạt động khai thác khoáng sản phải tuân thủ quy định nào?",o:["Ai cũng có thể tự khai thác nếu đất thuộc về mình","Phải được cơ quan nhà nước có thẩm quyền cho phép","Chỉ cần báo cho trưởng thôn, tổ trưởng dân phố biết","Khai thác xong mới cần làm thủ tục xin phép sau"],a:1,e:"Hoạt động khoáng sản phải được cơ quan nhà nước có thẩm quyền cho phép; khai thác trái phép cát sỏi gây sạt lở bị cấm."},
-{t:3,q:"Dùng túi vải, túi giấy, lá thay túi ni-lông có ý nghĩa gì?",o:["Bảo vệ môi trường vì túi ni-lông rất lâu phân huỷ","Làm cho việc đi chợ trở nên vất vả, tốn kém hơn","Chỉ là trào lưu nhất thời, không có tác dụng thật","Giúp túi ni-lông được sử dụng nhiều hơn trước"],a:0,e:"Túi ni-lông lâu phân huỷ gây ô nhiễm; dùng túi vải, giấy, lá thay thế là bảo vệ môi trường."},
-{t:3,q:"Phun thuốc trừ sâu hoá học để diệt hết côn trùng trên ruộng là việc làm thế nào?",o:["Đúng, vì côn trùng đều có hại cho cây trồng cả","Tốt, giúp cây trồng lớn nhanh và cho năng suất cao","Không ảnh hưởng gì đến sức khoẻ của con người","Sai, gây độc cây trồng, hại sức khoẻ, ô nhiễm đất"],a:3,e:"Thuốc trừ sâu hoá học gây độc, hại sức khoẻ, ô nhiễm đất; nên dùng chế phẩm sinh học."},
-{t:3,q:"Học sinh bảo vệ môi trường bằng biện pháp nào sau đây?",o:["Vứt rác xuống kênh mương cho nước cuốn đi xa","Đốt rác nhựa ngay trong sân trường cho gọn sạch","Không xả rác, phân loại rác, bỏ rác đúng nơi quy định","Chặt cây xanh trong trường để lấy chỗ vui chơi"],a:2,e:"Không xả rác, phân loại rác, bỏ đúng nơi là biện pháp học sinh bảo vệ môi trường."},
-{t:3,q:"Em nên tuyên truyền điều gì với người thân, hàng xóm về môi trường?",o:["Khuyến khích vứt rác xuống sông để nhà cửa sạch sẽ","Không vứt rác, xác động vật xuống kênh mương, sông ngòi","Đổ nước thải sinh hoạt trực tiếp ra đường phố lớn","Chặt bỏ cây xanh quanh nhà để tránh rụng lá bẩn sân"],a:1,e:"Tuyên truyền, vận động người thân, hàng xóm không vứt rác, xác động vật xuống kênh mương là bảo vệ môi trường."},
+[5,"Quan điểm đúng về phát triển kinh tế và môi trường là:",["Chỉ bảo vệ môi trường, ngừng mọi hoạt động sản xuất","Ưu tiên kinh tế, bỏ qua sức khoẻ của con người","Gắn phát triển kinh tế với bảo vệ môi trường, phát triển bền vững","Khai thác tài nguyên càng nhiều càng tốt cho kinh tế"],2,"Phát triển kinh tế phải gắn với bảo vệ môi trường — xu thế tất yếu, phát triển bền vững, không đánh đổi sức khoẻ."],
+[5,"Theo Hiến pháp 2013 (Điều 43), bảo vệ môi trường là trách nhiệm của:",["Mọi cá nhân, tổ chức; là nghĩa vụ của công dân","Chỉ các nhà máy, xí nghiệp quy mô lớn","Chỉ các cơ quan nhà nước có trách nhiệm","Chỉ những người sống gần nơi bị ô nhiễm"],0,"Bảo vệ môi trường là trách nhiệm của mọi cá nhân, tổ chức và là nghĩa vụ của công dân theo Điều 43 Hiến pháp 2013."],
+[5,"Hành vi nào sau đây đúng trong khai thác tài nguyên thiên nhiên?",["Khai thác khoáng sản trái phép để bán kiếm lời","Khai thác rừng trồng theo quy hoạch của Nhà nước","Chặt rừng tự nhiên lấy gỗ một cách tuỳ tiện","Đổ chất thải chưa xử lí ra sông, ra biển"],1,"Khai thác rừng trồng theo quy hoạch của Nhà nước là đúng; khai thác trái phép là vi phạm pháp luật."],
+[5,"Phát hiện người khai thác khoáng sản trái phép hoặc phá rừng, em nên:",["Im lặng vì việc đó không liên quan đến mình","Tham gia cùng họ để kiếm thêm thu nhập","Quay phim đăng mạng xã hội rồi bỏ qua","Tố cáo, báo cho cơ quan chức năng, kiểm lâm"],3,"Cần tố cáo khai thác khoáng sản trái phép, báo kiểm lâm hoặc cơ quan chức năng khi phát hiện phá rừng."],
+[5,"Phát triển bền vững được hiểu là sự phát triển:",["Đáp ứng nhu cầu hiện tại, không tổn hại thế hệ tương lai","Đáp ứng mọi nhu cầu hiện tại, bất chấp hậu quả lâu dài","Chỉ lo cho thế hệ tương lai, bỏ qua nhu cầu hiện tại","Tăng trưởng kinh tế thật nhanh trong thời gian ngắn"],0,"Phát triển bền vững là đáp ứng nhu cầu của hiện tại mà không làm tổn hại khả năng đáp ứng nhu cầu của các thế hệ tương lai."],
+[5,"Cách phân loại tài nguyên thiên nhiên nào sau đây là đúng?",["Tái tạo: than đá, dầu mỏ; không tái tạo: nắng, gió","Tái tạo: khoáng sản, than đá; không tái tạo: nước, rừng","Tái tạo: dầu mỏ, khoáng sản; không tái tạo: nắng, nước","Tái tạo: nắng, gió, nước, rừng trồng; không tái tạo: than, dầu mỏ"],3,"Tài nguyên tái tạo có thể phục hồi như nắng, gió, nước, rừng trồng; tài nguyên không tái tạo như than, dầu mỏ, khoáng sản dùng hết là cạn."],
+[5,"Trách nhiệm của tổ chức, doanh nghiệp trong bảo vệ môi trường là:",["Chỉ sản xuất thật nhiều, việc xử lí chất thải để sau","Xả thải ra môi trường rồi chờ cơ quan chức năng xử lí","Xử lí chất thải đạt chuẩn, khắc phục ô nhiễm do mình gây ra","Chỉ cần đóng thuế đầy đủ là đã bảo vệ môi trường"],2,"Tổ chức, doanh nghiệp phải xử lí chất thải đạt chuẩn, khắc phục ô nhiễm và bồi thường thiệt hại do mình gây ra."],
+[5,"Trồng cây gây rừng, phủ xanh đồi trọc có tác dụng:",["Chỉ làm cho cảnh quan thêm đẹp và mát mắt hơn","Chống lũ quét, sạt lở, bảo vệ đất và nguồn nước","Giúp khai thác gỗ thật nhiều trong thời gian ngắn","Thay thế hoàn toàn các biện pháp bảo vệ môi trường"],1,"Rừng giữ đất, giữ nước nên trồng cây gây rừng, phủ xanh đồi trọc giúp chống lũ quét, sạt lở, bảo vệ đất và nguồn nước."],
 
-{t:4,q:"Mục tiêu cá nhân là gì?",o:["Kết quả cụ thể mỗi người mong muốn đạt được trong thời gian nhất định","Ước mơ chung chung, không cần thời gian thực hiện cụ thể nào","Điều mà người khác mong muốn mình thực hiện cho họ","Việc làm hằng ngày lặp đi lặp lại không có đích đến rõ"],a:0,e:"Mục tiêu cá nhân là kết quả cụ thể mỗi người mong muốn đạt được trong khoảng thời gian nhất định."},
-{t:4,q:"Để đạt mục tiêu cá nhân, ngoài xác định mục tiêu cần có thêm điều gì?",o:["Chờ đợi may mắn đến với mình vào đúng thời điểm","Nhờ người khác làm thay những phần việc khó khăn","Chỉ cần cố gắng vào những ngày cuối cùng là đủ","Kế hoạch cụ thể với các bước thực hiện rõ ràng"],a:3,e:"Cần xác định mục tiêu và xây dựng kế hoạch cụ thể để thực hiện từng bước."},
-{t:4,q:"Kế hoạch học tập nào sau đây là phù hợp để đạt mục tiêu?",o:["Chỉ học khi thầy cô nhắc nhở, kiểm tra bài cũ","Học dồn vào đêm trước ngày kiểm tra cho nhớ lâu","Ôn tập mỗi ngày, làm bài tập trước khi đến lớp","Bỏ qua bài khó, chỉ làm những bài dễ trước"],a:2,e:"Ôn tập mỗi ngày, làm bài tập trước khi đến lớp, phát biểu, hỏi thầy cô khi khó là kế hoạch cụ thể, hiệu quả."},
-{t:4,q:"Quan điểm nào sau đây về mục tiêu học tập là sai?",o:["Đặt mục tiêu rõ ràng giúp học tập có định hướng tốt","Chỉ cần cố gắng khi gần thi, không cần mục tiêu, kế hoạch","Kế hoạch cụ thể giúp kiểm tra tiến độ học tập của mình","Kiên trì thực hiện kế hoạch sẽ đạt kết quả tốt hơn"],a:1,e:"“Chỉ cố gắng khi gần thi, không cần mục tiêu kế hoạch, để tự nhiên” là quan điểm sai."},
-{t:4,q:"Khi gặp bài khó trong quá trình thực hiện mục tiêu học tập, em nên làm gì?",o:["Hỏi thầy cô, bạn bè để tháo gỡ và tiếp tục kế hoạch","Bỏ qua bài khó, không cần tìm hiểu thêm nữa","Từ bỏ mục tiêu đã đặt ra vì quá khó thực hiện","Chép bài của bạn cho xong để nộp đúng hạn"],a:0,e:"Hỏi thầy cô khi gặp khó khăn là một phần của kế hoạch thực hiện mục tiêu học tập."},
-{t:4,q:"Việc chủ động phát biểu xây dựng bài trên lớp giúp em điều gì?",o:["Làm mất thời gian học tập của các bạn trong lớp","Chỉ giúp em được thầy cô chú ý, khen ngợi nhiều hơn","Không liên quan gì đến mục tiêu học tập của em","Hiểu bài sâu hơn, tiến gần mục tiêu học tập đã đặt"],a:3,e:"Phát biểu xây dựng bài là hành động cụ thể trong kế hoạch đạt mục tiêu học tập."},
-{t:4,q:"Mục tiêu cá nhân rõ ràng mang lại lợi ích gì?",o:["Giúp em không cần phải cố gắng, nỗ lực thêm nữa","Định hướng hành động, kiểm tra tiến độ, thêm kiên trì","Khiến em áp lực và muốn bỏ cuộc sớm hơn trước","Chỉ có tác dụng khi mục tiêu đó thật là lớn lao"],a:1,e:"Mục tiêu rõ ràng giúp định hướng, kiểm tra tiến độ và kiên trì thực hiện kế hoạch."},
-{t:4,q:"Khi kết quả học tập chưa đạt mục tiêu đề ra, em nên làm gì?",o:["Từ bỏ mục tiêu, chuyển sang việc khác dễ hơn","Đổ lỗi cho thầy cô, bạn bè và hoàn cảnh xung quanh","Xem lại kết quả, điều chỉnh kế hoạch học tập phù hợp","Tiếp tục cách học cũ dù không mang lại hiệu quả"],a:2,e:"Cần xem lại kết quả, rút kinh nghiệm và điều chỉnh kế hoạch để đạt mục tiêu."},
-
-{t:5,q:"Tình huống: Nhóm của Lan và Hùng làm đồ dùng học tập từ vật liệu tái chế. Lan chủ động phân công công việc, Hùng tự tìm cách cải tiến sản phẩm cho đẹp và bền hơn mà không đợi ai nhắc. Việc làm của nhóm thể hiện điều gì?",o:["Chỉ thích làm đồ thủ công cho vui, không có ý nghĩa gì","Muốn được thầy cô khen ngợi hơn các nhóm khác","Trốn tránh việc học bài bằng cách làm đồ dùng tái chế","Lao động tự giác, sáng tạo và bảo vệ môi trường"],a:3,e:"Chủ động làm không đợi nhắc là tự giác; cải tiến sản phẩm là sáng tạo; tái chế là bảo vệ môi trường."},
-{t:5,q:"Tình huống: Sản phẩm tái chế từ chai nhựa, giấy cũ của nhóm Lan – Hùng được cả lớp sử dụng. Ý nghĩa chính của việc làm này là gì?",o:["Giảm rác thải, tiết kiệm tài nguyên, bảo vệ môi trường","Giúp nhóm bán được nhiều sản phẩm, kiếm thêm thu nhập","Làm cho lớp học có thêm nhiều đồ trang trí bắt mắt","Chứng tỏ nhóm khéo tay hơn hẳn các nhóm còn lại"],a:0,e:"Tái chế giúp giảm rác thải, tiết kiệm tài nguyên thiên nhiên, bảo vệ môi trường."},
-{t:5,q:"Tình huống: Minh đặt mục tiêu đạt học sinh giỏi cuối kì I và lập kế hoạch ôn tập mỗi ngày, làm bài tập trước khi đến lớp. Nam cho rằng không cần mục tiêu, gần thi mới học cũng được. Ý kiến của ai đúng?",o:["Nam đúng, vì học gần thi sẽ nhớ bài lâu hơn hẳn","Cả hai đều đúng như nhau, tuỳ cách học mỗi người","Minh đúng, vì cần mục tiêu và kế hoạch cụ thể rõ ràng","Cả hai đều sai, học tập không cần mục tiêu gì cả"],a:2,e:"Cần xác định mục tiêu và kế hoạch cụ thể; quan điểm để tự nhiên, gần thi mới cố gắng là sai."},
-{t:5,q:"Tình huống: Sau khi nghe Minh chia sẻ, Nam muốn thay đổi cách học. Nam nên bắt đầu bằng việc gì?",o:["Học dồn thật nhiều vào tuần cuối trước kì thi","Xác định mục tiêu cụ thể và kế hoạch ôn tập đều đặn","Nhờ Minh làm bài tập hộ để tiết kiệm thời gian học","Chỉ học những môn mình thích, bỏ qua môn còn lại"],a:1,e:"Nam cần xác định mục tiêu cá nhân cụ thể và lập kế hoạch ôn tập mỗi ngày để thực hiện."}
+[6,"Mục tiêu “18 tuổi chinh phục đỉnh Phan-xi-păng” của học sinh lớp 8 thuộc:",["Lĩnh vực phát triển bản thân, dài hạn","Lĩnh vực cống hiến xã hội, ngắn hạn","Lĩnh vực tài chính, mục tiêu ngắn hạn","Lĩnh vực gia đình, bạn bè, dài hạn"],0,"Chinh phục Phan-xi-păng là mục tiêu phát triển bản thân; từ lớp 8 đến 18 tuổi là dài hạn."],
+[6,"Mục tiêu “Dậy sớm chạy 3 vòng quanh sân mỗi sáng” thuộc:",["Lĩnh vực tài chính, mục tiêu dài hạn","Lĩnh vực nghề nghiệp, mục tiêu dài hạn","Lĩnh vực sức khoẻ, mục tiêu ngắn hạn hằng ngày","Lĩnh vực cống hiến xã hội, ngắn hạn"],2,"Chạy bộ mỗi sáng là mục tiêu sức khoẻ, thực hiện hằng ngày nên là ngắn hạn."],
+[6,"Mục tiêu “Tháng này đọc xong cuốn sách kĩ năng làm việc nhóm” thuộc:",["Lĩnh vực sức khoẻ, dài hạn nhiều năm","Lĩnh vực tài chính, ngắn hạn trong tháng","Lĩnh vực gia đình, dài hạn nhiều năm","Lĩnh vực học tập, ngắn hạn trong tháng"],3,"Đọc sách kĩ năng là mục tiêu học tập, hoàn thành trong tháng nên là ngắn hạn."],
+[6,"Hai mục tiêu “24 tuổi trở thành nhà văn thiếu nhi” và “Mùa đông này quyên góp áo ấm cho trẻ em vùng cao” lần lượt thuộc:",["Cả hai đều là mục tiêu tài chính dài hạn","Nghề nghiệp dài hạn; cống hiến xã hội ngắn hạn","Sức khoẻ ngắn hạn; học tập dài hạn","Cả hai đều là mục tiêu học tập ngắn hạn"],1,"Nhà văn thiếu nhi là mục tiêu nghề nghiệp dài hạn; quyên góp áo ấm mùa đông là cống hiến xã hội ngắn hạn."],
+[6,"Nguyên tắc SMART khi xác định mục tiêu yêu cầu mục tiêu phải:",["Mơ hồ, chung chung, không cần con số cụ thể","Càng xa vời, khó đạt được càng tốt","Cụ thể, đo lường được, khả thi, có thời hạn rõ ràng","Chỉ cần nghĩ trong đầu, không cần viết ra"],2,"SMART: cụ thể (Specific), đo lường được (Measurable), đạt được/khả thi (Achievable), liên quan/thực tế (Relevant), có thời hạn (Time-bound)."],
+[6,"Thứ tự đúng các bước lập kế hoạch thực hiện mục tiêu là:",["Liệt kê việc cần làm → sắp xếp ưu tiên → xác định thời gian, nguồn lực → thực hiện, đánh giá, điều chỉnh","Sắp xếp ưu tiên → liệt kê việc cần làm → đánh giá kết quả → xác định thời gian, nguồn lực cần thiết","Xác định thời gian, nguồn lực → đánh giá kết quả → liệt kê việc cần làm → sắp xếp ưu tiên","Thực hiện ngay → liệt kê việc cần làm → sắp xếp ưu tiên → xác định thời gian, nguồn lực"],0,"Lập kế hoạch: liệt kê việc cần làm, sắp xếp thứ tự ưu tiên, xác định thời gian và nguồn lực, cam kết thực hiện, thường xuyên đánh giá và điều chỉnh khi cần."],
+[6,"Viết mục tiêu ra giấy có tác dụng giúp em:",["Thay thế hoàn toàn cho việc hành động","Mục tiêu tự hoàn thành mà không cần làm","Không cần đánh giá kết quả thực hiện nữa","Ghi nhớ và tập trung thực hiện mục tiêu"],3,"Viết mục tiêu ra giấy giúp ghi nhớ, tập trung thực hiện mục tiêu."],
+[6,"Để có cuộc sống cân bằng và thực hiện tốt mục tiêu, em nên:",["Chỉ đặt mục tiêu học tập, bỏ qua sức khoẻ, gia đình","Đặt mục tiêu nhiều lĩnh vực; liệt kê việc, ưu tiên, đánh giá, điều chỉnh","Làm việc tuỳ hứng, không cần thứ tự ưu tiên","Lập kế hoạch xong thì không bao giờ thay đổi"],1,"Cuộc sống cân bằng cần mục tiêu ở nhiều lĩnh vực. Lập kế hoạch gồm: liệt kê việc cần làm, sắp xếp ưu tiên, xác định thời gian, nguồn lực, đánh giá thường xuyên và điều chỉnh khi hoàn cảnh thay đổi."]
 ];
-
-var LETTERS=["A","B","C","D"];
-var answered={}; /* idx -> chosen */
-var view={type:"all",topic:-1,ids:null};
-var listEl=document.getElementById("list");
-var filtersEl=document.getElementById("filters");
-
-function counts(){var done=0,ok=0;for(var k in answered){done++;if(answered[k]===Q[k].a)ok++;}return{done:done,ok:ok,wrong:done-ok};}
-function viewIds(){
-  if(view.ids)return view.ids.slice();
-  var ids=[];for(var i=0;i<Q.length;i++){if(view.type==="all"||Q[i].t===view.topic)ids.push(i);}return ids;
-}
-function buildFilters(){
-  var html='<button type="button" data-f="all" class="'+(view.type==="all"&&!view.ids?"active":"")+'">Cả bộ 50 câu</button>';
-  for(var i=0;i<TOPICS.length;i++){
-    var n=Q.filter(function(x){return x.t===i;}).length;
-    html+='<button type="button" data-f="'+i+'" class="'+(view.type==="topic"&&view.topic===i&&!view.ids?"active":"")+'">'+TOPICS[i]+' ('+n+' câu)</button>';
-  }
-  filtersEl.innerHTML=html;
-  var btns=filtersEl.querySelectorAll("button");
-  btns.forEach(function(b){b.addEventListener("click",function(){
-    view.ids=null;
-    if(b.dataset.f==="all"){view.type="all";view.topic=-1;}else{view.type="topic";view.topic=parseInt(b.dataset.f,10);}
-    hideWrong();render();
-    window.scrollTo({top:0,behavior:"smooth"});
-  });});
-}
+var state=Q.map(function(){return null;}); // null | chosen index
+var filter=0; // 0=all, 2..6 lesson, -1 wrong redo
+var filtersEl=document.getElementById('filters'),listEl=document.getElementById('list');
+function mkBtn(label,val){var b=document.createElement('button');b.textContent=label;b.dataset.v=val;if(filter===val)b.className='on';b.onclick=function(){filter=val;render();};return b;}
+function visible(i){if(filter===0)return true;if(filter===-1)return state[i]!==null&&state[i]!==Q[i][3]||redoSet.indexOf(i)>-1;return Q[i][0]===filter;}
+var redoSet=[];
 function render(){
-  buildFilters();
-  var ids=viewIds();
-  var html="";
-  ids.forEach(function(idx){
-    var item=Q[idx], chosen=answered[idx], done=chosen!==undefined;
-    html+='<article class="q" id="q'+idx+'"><div class="qtop"><span class="num">Câu '+(idx+1)+'</span><span class="tag">'+TOPICS[item.t]+'</span></div>';
-    html+='<h2>'+item.q+'</h2><div class="opts">';
-    item.o.forEach(function(opt,j){
-      var cls="opt";
-      if(done&&j===item.a)cls+=" correct";
-      else if(done&&j===chosen)cls+=" wrong";
-      html+='<button type="button" class="'+cls+'" data-q="'+idx+'" data-o="'+j+'"'+(done?" disabled":"")+'><span class="L">'+LETTERS[j]+'</span><span>'+opt+'</span></button>';
-    });
-    html+='</div>';
-    if(done){
-      var ok=chosen===item.a;
-      html+='<div class="exp show">'+(ok?'<b class="ok">Đúng rồi!</b> ':'<b class="no">Chưa đúng. Đáp án đúng là '+LETTERS[item.a]+'.</b> ')+item.e+'</div>';
-    }
-    html+='</article>';
-  });
-  listEl.innerHTML=html||'<p class="empty">Không có câu nào trong mục này.</p>';
-  listEl.querySelectorAll(".opt").forEach(function(b){
-    b.addEventListener("click",function(){
-      answered[parseInt(b.dataset.q,10)]=parseInt(b.dataset.o,10);
-      render();
-    });
-  });
-  updateStats(ids);
+ filtersEl.innerHTML='';
+ filtersEl.appendChild(mkBtn('Ôn cả bộ (40 câu)',0));
+ [2,3,4,5,6].forEach(function(l){filtersEl.appendChild(mkBtn('Bài '+l+' (8 câu)',l));});
+ listEl.innerHTML='';
+ var shown=0;
+ Q.forEach(function(q,i){
+   if(!visible(i))return; shown++;
+   var card=document.createElement('article');card.className='q';
+   var tag=document.createElement('span');tag.className='tag';tag.textContent=LESSONS[q[0]];card.appendChild(tag);
+   var h=document.createElement('h2');h.textContent='Câu '+(i+1)+'. '+q[1];card.appendChild(h);
+   var opts=document.createElement('div');opts.className='opts';
+   q[2].forEach(function(text,j){
+     var b=document.createElement('button');b.className='opt';
+     var letter=document.createElement('b');letter.textContent='ABCD'[j];
+     var span=document.createElement('span');span.textContent=text;
+     b.appendChild(letter);b.appendChild(span);
+     if(state[i]!==null){b.disabled=true;if(j===q[3])b.classList.add('correct');else if(j===state[i])b.classList.add('wrong');}
+     b.onclick=function(){if(state[i]!==null)return;state[i]=j;var r=redoSet.indexOf(i);if(r>-1)redoSet.splice(r,1);render();};
+     opts.appendChild(b);
+   });
+   card.appendChild(opts);
+   if(state[i]!==null){
+     var e=document.createElement('div');e.className='exp show';
+     var ok=state[i]===q[3];
+     e.innerHTML='<b class="'+(ok?'ok':'no')+'">'+(ok?'Đúng! ':'Chưa đúng. ')+'Đáp án: '+'ABCD'[q[3]]+'.</b> ';
+     e.appendChild(document.createTextNode(q[4]));
+     card.appendChild(e);
+   }
+   listEl.appendChild(card);
+ });
+ if(shown===0){listEl.innerHTML='<section class="panel">Chưa có câu sai nào để làm lại. Hãy làm bài trước nhé!</section>';}
+ updateStats();
 }
-function updateStats(ids){
-  var c=counts();
-  document.getElementById("stDone").textContent=c.done+"/50";
-  document.getElementById("stScore").textContent=c.ok;
-  document.getElementById("stWrong").textContent=c.wrong;
-  document.getElementById("barFill").style.width=(c.done/50*100)+"%";
-  var res=document.getElementById("result");
-  var viewDone=ids.filter(function(i){return answered[i]!==undefined;}).length;
-  if(ids.length>0&&viewDone===ids.length){
-    var viewOk=ids.filter(function(i){return answered[i]===Q[i].a;}).length;
-    res.innerHTML='<div>Hoàn thành '+(view.ids?"phần làm lại":(view.type==="all"?"cả bộ 50 câu":"chủ đề này"))+'</div><div class="score">'+viewOk+'/'+ids.length+' câu đúng</div><p>'+(viewOk===ids.length?"Xuất sắc! Em đã nắm chắc phần này.":"Xem danh sách câu sai bên trên và bấm “Làm lại câu sai” để ôn lại nhé.")+'</p>';
-    res.classList.add("show");
-  }else{res.classList.remove("show");}
+function updateStats(){
+ var done=0,right=0,wrong=[];
+ state.forEach(function(s,i){if(s!==null){done++;if(s===Q[i][3])right++;else wrong.push(i);}});
+ document.getElementById('prog').textContent='Đã làm: '+done+'/40';
+ document.getElementById('score').textContent='Đúng: '+right+' · Sai: '+(done-right)+(done===40?' · Điểm: '+(right/4).toFixed(2).replace('.',',')+'/10':'');
+ document.getElementById('barfill').style.width=(done/40*100)+'%';
+ var box=document.getElementById('wrongBox');
+ if(wrong.length){box.innerHTML='<p><b>Danh sách câu sai ('+wrong.length+'):</b></p><ul class="wronglist">'+wrong.map(function(i){return '<li>Câu '+(i+1)+' (Bài '+Q[i][0]+') — đáp án đúng: '+'ABCD'[Q[i][3]]+'</li>';}).join('')+'</ul>';}
+ else box.innerHTML=done?'<p><b>Chưa có câu sai nào. Tốt lắm!</b></p>':'';
 }
-function wrongIds(){return Object.keys(answered).map(Number).filter(function(i){return answered[i]!==Q[i].a;}).sort(function(a,b){return a-b;});}
-function hideWrong(){var w=document.getElementById("wrongBox");w.classList.remove("show");w.innerHTML="";}
-document.getElementById("btnWrong").addEventListener("click",function(){
-  var w=document.getElementById("wrongBox"), ids=wrongIds();
-  if(!ids.length){w.innerHTML="<h3>Danh sách câu sai</h3><p class='empty'>Chưa có câu sai nào. Làm bài rồi quay lại xem nhé!</p>";}
-  else{
-    var html="<h3>Danh sách câu sai ("+ids.length+" câu)</h3><ul>";
-    ids.forEach(function(i){html+="<li><b>Câu "+(i+1)+"</b> ("+TOPICS[Q[i].t]+"): em chọn "+LETTERS[answered[i]]+", đáp án đúng <b>"+LETTERS[Q[i].a]+"</b> – "+Q[i].o[Q[i].a]+"</li>";});
-    w.innerHTML=html+"</ul>";
-  }
-  w.classList.add("show");w.scrollIntoView({behavior:"smooth",block:"start"});
-});
-document.getElementById("btnRedo").addEventListener("click",function(){
-  var ids=wrongIds();
-  if(!ids.length){document.getElementById("btnWrong").click();return;}
-  ids.forEach(function(i){delete answered[i];});
-  view={type:"all",topic:-1,ids:ids};
-  hideWrong();render();window.scrollTo({top:0,behavior:"smooth"});
-});
-document.getElementById("btnReset").addEventListener("click",function(){
-  answered={};view={type:"all",topic:-1,ids:null};hideWrong();render();window.scrollTo({top:0,behavior:"smooth"});
-});
+document.getElementById('redoWrong').onclick=function(){
+ var wrong=[];state.forEach(function(s,i){if(s!==null&&s!==Q[i][3])wrong.push(i);});
+ if(!wrong.length){filter=-1;redoSet=[];render();return;}
+ redoSet=wrong.slice();wrong.forEach(function(i){state[i]=null;});filter=-1;render();
+ window.scrollTo({top:0,behavior:'smooth'});
+};
+document.getElementById('reset').onclick=function(){state=Q.map(function(){return null;});redoSet=[];filter=0;render();window.scrollTo({top:0,behavior:'smooth'});};
 render();
 </script>
 </body>
